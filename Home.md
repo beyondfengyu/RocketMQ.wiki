@@ -1,0 +1,3 @@
+Welcome to the RocketMQ wiki!
+
+由于RocketMQ开源的源码把注释都去掉了，造成大家阅读有点困难，特意Fork了一份RocketMQ源码，在里面加上一些自己的注释和理解，希望能够对大家阅读和理解RocketMQ有帮助！
